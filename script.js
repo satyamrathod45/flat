@@ -121,8 +121,8 @@ function renderPracticals(query = "") {
 
     container.innerHTML = filtered.map(practical => {
 
-        const filePath =
-            `${currentSubject}/72_Practical_${practical.number}.pdf`;
+const filePath =
+    `${currentSubject.toLowerCase()}/72_Practical_${practical.number}.pdf`;
 
         return `
             <article class="practical-card">
