@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">P</span>
+                Practical<span class="blue">Library</span>
+            </div>
+            <span class="semester">Semester V</span>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="tag">ACADEMIC RESOURCES</span>
+            <h1>Practical Library<span class="blue">.</span></h1>
+            <p>Access, explore and download your subject practicals in one place.</p>
+        </section>
+
+        <section class="subjects">
+            <button class="subject active" data-subject="FLAT">FLAT</button>
+            <button class="subject" data-subject="DAA">DAA</button>
+            <button class="subject" data-subject="FAI">FAI</button>
+            <button class="subject" data-subject="DIP">DIP</button>
+        </section>
+
+        <section class="toolbar" id="toolbar">
+            <div>
+                <h2 id="subject-title">FLAT Practicals</h2>
+                <p id="subject-description">
+                    Formal Language and Automata Theory
+                </p>
+            </div>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Search practicals..."
+                autocomplete="off"
+                aria-label="Search practicals"
+            >
+        </section>
+
+        <section id="practical-container" class="practical-grid">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Practical Library &copy; 2026</p>
+        <p>Learn. Explore. Build.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
